@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400527819100",
+    "project_id": "praktikum-3-todo",
+    "storage_bucket": "praktikum-3-todo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400527819100:android:4b1e8ace7228c954af0199",
+        "android_client_info": {
+          "package_name": "com.example.prak2_aplikasi_catatan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSHa9-7y39P73rThDfTE17ILp2NNd2Qyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
